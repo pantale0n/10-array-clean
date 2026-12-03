@@ -7,12 +7,12 @@ function res (massiv, fn) {
         newarr.push(element);
         }
     }
-    return massiv;
+    return newarr;
 }
 
 
 function del (num) {
-    return num <= 0;
+    return num <= 80;
 }
 
 let result = res(arr, del);
