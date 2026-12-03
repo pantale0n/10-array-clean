@@ -3,8 +3,7 @@ const arr = [9, 16, 25, 84, 7, 6];
 function res (massiv, fn) {
     let newarr = []
     for (let element of massiv) {
-        fn(element);
-        if (i(element)!= true) {
+        if (!fn(element)) {
         newarr.push(element);
         }
     }
@@ -13,8 +12,8 @@ function res (massiv, fn) {
 
 
 function del (num) {
-    return num <= 80;
+    return num <= 0;
 }
 
-let result = res(arr, 9)
+let result = res(arr, del);
 console.log(result);
